@@ -1,0 +1,111 @@
+body {
+	background: white;
+}
+
+.frame {
+  width: 500px;
+	height: 800px;
+	border: solid black;
+   top: 30%;
+  left: 30%;
+ position: relative;
+ background: red;
+}
+
+.eye {
+ width: 400px;
+  height: 400px;	
+  background: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(135deg);
+  border-radius: 75% 0;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.iris {
+	width: 180px;
+  height: 180px;	
+  background: black;
+  border-radius: 100%;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+ transform: translate(-50%, -50%);
+}
+
+.circle {
+  width: 350px;
+  height: 350px;
+ background: dodgerblue;
+ border-radius: 100%;
+ position: absolute;
+ left: 50%;
+ top: 50%;
+ transform: translate(-50%, -50%);
+
+}
+
+.lid {
+ width: 600px;
+  height: 360px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+ transform: translate(-50%, -50%) rotate(-220deg);
+ z-index: 1;
+}
+
+.lid span {
+	display: block;
+ width: 100%;
+  height: 0%;
+  background: #ef888c;
+  border-radius: 0 0 60% 60%;
+  transition: 0.4s all;
+}
+
+.eye:hover .lid span {
+	height: 100%;
+}
+
+
+/* League Mono Font */
+@font-face {
+  font-family: 'LeagueMono';
+  src: url(../fonts/LeagueMonoVariable.ttf) format('truetype');
+  font-weight: 30 200;
+}
+
+.league {
+  font-family: 'LeagueMono';
+  font-size: 80px;
+  font-weight: 200;
+  font-variation-settings: "wdth" 200;
+  text-rendering: geometricPrecision;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(225deg);
+  color: white;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url(../fonts/RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf);
+}
+
+.text {
+  font-family: 'RobotoFlex';
+  font-size: 50px;
+  position:absolute;
+  top: 700px;
+  color: white;
+  width: 800px;
+  letter-spacing: 0px;
+  line-height: 24px;
+  left: 60px;
+}
+
